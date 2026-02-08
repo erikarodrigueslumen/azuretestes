@@ -1,0 +1,14 @@
+
+python -m venv .venv
+# Linux/Mac
+source .venv/bin/activate
+# Windows (PowerShell)
+# .venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+
+
+
+OPENAI_API_KEY=coloque_sua_chave_aqui
+OPENAI_MODEL=gpt-4o-mini
+``
